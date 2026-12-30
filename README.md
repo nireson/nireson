@@ -28,10 +28,10 @@ why each one exists.
 </tr>
 <tr>
 <td valign="top">
-<a href="https://nireson.github.io/story-to-social/"><img src="https://raw.githubusercontent.com/nireson/story-to-social/main/docs/demo.gif" width="220" alt="A vertical social cut of a NASA news conference with captions and name tag"></a>
+<a href="https://nireson.github.io/story-to-social/demo/"><img src="https://raw.githubusercontent.com/nireson/story-to-social/main/docs/demo.gif" width="220" alt="A vertical social cut of a NASA news conference with captions and name tag"></a>
 <br><b>story-to-social</b>
 <br>Turns an interview video, its transcript and the published story into vertical social cuts that lead with what the story left out, with standards checks on every cut.
-<br><a href="https://nireson.github.io/story-to-social/">Live demo</a> · <a href="https://github.com/nireson/story-to-social">Repo</a>
+<br><a href="https://nireson.github.io/story-to-social/demo/">Live demo</a> · <a href="https://github.com/nireson/story-to-social">Repo</a>
 </td>
 <td valign="top">
 <a href="https://github.com/nireson/prose-signals"><img src="https://raw.githubusercontent.com/nireson/prose-signals/main/docs/demo.gif" alt="prose-signals highlighting flagged passages in a draft"></a>
@@ -42,16 +42,16 @@ why each one exists.
 </tr>
 <tr>
 <td valign="top">
-<a href="https://nireson.github.io/sphere-pano-stitcher/"><img src="https://raw.githubusercontent.com/nireson/sphere-pano-stitcher/main/docs/inlet-360.jpg" alt="A 360-degree panorama over a coastal inlet"></a>
+<a href="https://nireson.github.io/sphere-pano-stitcher/demo/"><img src="https://raw.githubusercontent.com/nireson/sphere-pano-stitcher/main/docs/inlet-360.jpg" alt="A 360-degree panorama over a coastal inlet"></a>
 <br><b>sphere-pano-stitcher</b>
 <br>Stitches the photos of a drone sphere panorama into one 360-degree image, with a viewer you can drag around.
-<br><a href="https://nireson.github.io/sphere-pano-stitcher/">Live demo</a> · <a href="https://github.com/nireson/sphere-pano-stitcher">Repo</a>
+<br><a href="https://nireson.github.io/sphere-pano-stitcher/demo/">Live demo</a> · <a href="https://github.com/nireson/sphere-pano-stitcher">Repo</a>
 </td>
 <td valign="top">
-<a href="https://nireson.github.io/agent-drift-monitor/"><img src="https://raw.githubusercontent.com/nireson/agent-drift-monitor/main/docs/report-desktop.png" alt="A run report flagging a coding agent as looping at step 7"></a>
+<a href="https://nireson.github.io/agent-drift-monitor/demo/"><img src="https://raw.githubusercontent.com/nireson/agent-drift-monitor/main/docs/report-desktop.png" alt="A run report flagging a coding agent as looping at step 7"></a>
 <br><b>agent-drift-monitor</b>
 <br>Watches Claude Code sessions and uses a small, cheap model to flag agents that drift off task, loop on a failing command or stall.
-<br><a href="https://nireson.github.io/agent-drift-monitor/">Live demo</a> · <a href="https://github.com/nireson/agent-drift-monitor">Repo</a>
+<br><a href="https://nireson.github.io/agent-drift-monitor/demo/">Live demo</a> · <a href="https://github.com/nireson/agent-drift-monitor">Repo</a>
 </td>
 </tr>
 </table>
